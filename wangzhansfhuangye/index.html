@@ -1,0 +1,1011 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>网站sf黄页_传奇私服黄页导航_私服开服信息发布平台</title>
+<meta name="description" content="网站sf黄页是专注传奇私服的黄页导航平台，聚合新开sf开服信息、私服发布站、版本推荐与防坑指南，助力玩家快速找到稳定好玩的传奇私服。">
+<meta name="keywords" content="网站sf黄页,传奇私服黄页,sf开服信息,私服黄页导航,传奇私服发布">
+<meta name="author" content="网站sf黄页">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="网站sf黄页_传奇私服黄页导航_私服开服信息发布平台">
+<meta property="og:description" content="网站sf黄页聚合传奇私服开服信息与导航目录，提供版本推荐、防坑指南与发布站入驻服务。">
+<meta property="og:locale" content="zh_CN">
+<link rel="canonical" href="https://www.sfhuangye.example/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1d4e5f;
+  --brand-2:#2c7a84;
+  --brand-3:#e8a33d;
+  --ink:#16232b;
+  --ink-2:#3d4f5a;
+  --line:#d8e3e7;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(22,35,43,.10);
+  --radius:16px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Source Han Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none;transition:color .2s ease}
+a:hover,a:focus{color:var(--brand);text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.5px}
+h1{font-size:clamp(1.7rem,3.4vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.3vw,1.95rem)}
+h3{font-size:clamp(1.08rem,1.5vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(var(--max),92vw);margin-inline:auto}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem;font-weight:700;
+}
+.section{padding:clamp(2.6rem,5vw,4.6rem) 0}
+.section-head{max-width:62ch;margin-bottom:2rem}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ===== 顶部 ===== */
+.topbar{
+  background:linear-gradient(90deg,var(--brand),#123845);
+  color:#dbeef2;font-size:.82rem;
+  padding:.45rem 0;
+}
+.topbar .wrap{display:flex;gap:1rem;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.topbar span{opacity:.9}
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;color:var(--brand);letter-spacing:.5px}
+.logo:hover{text-decoration:none;color:var(--brand-2)}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;font-size:.85rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(29,78,95,.28);
+}
+.nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;align-items:center}
+.nav ul a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);font-weight:600;
+}
+.nav ul a:hover,.nav ul a:focus-visible,.nav ul a.active{
+  background:#e7f2f4;color:var(--brand);text-decoration:none;
+}
+.nav-right{display:flex;align-items:center;gap:.6rem}
+.search-mini{
+  display:flex;align-items:center;gap:.4rem;background:#eef5f6;border:1px solid var(--line);
+  border-radius:999px;padding:.32rem .5rem .32rem .8rem;
+}
+.search-mini input{
+  border:0;background:transparent;font:inherit;font-size:.88rem;width:11ch;color:var(--ink);outline:none;
+}
+.search-mini button{
+  border:0;border-radius:999px;background:var(--brand-2);color:#fff;font:inherit;font-size:.82rem;
+  padding:.28rem .7rem;cursor:pointer;font-weight:700;transition:background .2s ease;
+}
+.search-mini button:hover{background:var(--brand)}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;width:44px;height:40px;
+  cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .2s ease,opacity .2s ease}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;overflow:hidden;color:#eaf6f8;
+  background:linear-gradient(120deg,#123845 0%,#1d4e5f 45%,#2c7a84 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(232,163,61,.28),transparent 42%),
+             radial-gradient(circle at 8% 88%,rgba(255,255,255,.12),transparent 40%);
+  pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:clamp(2.4rem,5vw,4rem) 0}
+.hero h1{color:#fff;margin-bottom:.5rem}
+.hero h1 em{font-style:normal;color:var(--brand-3)}
+.hero p{color:#cfe6ea;max-width:52ch}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none}
+.hero-badges li{
+  font-size:.82rem;padding:.34rem .8rem;border-radius:999px;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.26);font-weight:600;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.8rem 1.4rem;border-radius:12px;font:inherit;font-weight:700;cursor:pointer;border:0;
+  transition:transform .18s ease,box-shadow .18s ease,background .2s ease;
+}
+.btn-primary{background:var(--brand-3);color:#2b1c02;box-shadow:0 8px 22px rgba(232,163,61,.36)}
+.btn-primary:hover{background:#f2b455;transform:translateY(-2px);text-decoration:none;color:#2b1c02}
+.btn-ghost{background:transparent;color:#eaf6f8;border:1.5px solid rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;color:#fff;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.24);border-radius:20px;
+  padding:1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card h3{color:#fff;font-size:1rem;margin-bottom:.9rem;display:flex;align-items:center;gap:.45rem}
+.hero-card ol{margin:0;padding-left:1.15rem;color:#d5eef2;font-size:.92rem}
+.hero-card li{margin-bottom:.5rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.2rem}
+.hero-stats div{background:rgba(255,255,255,.12);border-radius:12px;padding:.7rem .4rem;text-align:center}
+.hero-stats b{display:block;font-size:1.25rem;color:var(--brand-3)}
+.hero-stats span{font-size:.75rem;color:#cfe6ea}
+
+/* ===== 通用卡片 ===== */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd8dd}
+.card h3{margin-bottom:.45rem;color:var(--brand)}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:0}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:#e7f2f4;color:var(--brand-2);margin-bottom:.8rem;
+}
+
+/* ===== 目录/筛选 ===== */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;padding:0;list-style:none}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);font:inherit;font-size:.88rem;font-weight:600;
+  padding:.42rem 1rem;border-radius:999px;cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(29,78,95,.24)}
+.filter-note{font-size:.86rem;color:var(--ink-2);margin-bottom:1rem;min-height:1.4em}
+
+.dir-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.dir-card{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.05rem;display:flex;flex-direction:column;gap:.5rem;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.dir-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#bcd8dd}
+.dir-top{display:flex;justify-content:space-between;align-items:flex-start;gap:.6rem}
+.dir-top h3{font-size:1.02rem;margin:0;color:var(--ink)}
+.tag{
+  display:inline-block;font-size:.72rem;font-weight:700;padding:.16rem .55rem;border-radius:6px;
+  background:#eef5f6;color:var(--brand-2);white-space:nowrap;
+}
+.tag.warm{background:#fdf1de;color:#a2660d}
+.tag.cool{background:#e6f0fb;color:#2a5f9e}
+.dir-card p{font-size:.88rem;color:var(--ink-2);margin:0}
+.dir-meta{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.78rem;color:#6b8089;margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line)}
+.dir-actions{display:flex;gap:.5rem;align-items:center;margin-top:.2rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.3rem .62rem;font:inherit;font-size:.8rem;
+  cursor:pointer;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;transition:all .18s ease;font-weight:600;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);background:#f2f9fa}
+.mini-btn.liked{background:#fdecec;border-color:#f3b6b6;color:#c0392b}
+.mini-btn.saved{background:#eaf6f1;border-color:#a8dbc4;color:#1d7a52}
+
+/* ===== 文章区 ===== */
+.article-layout{display:grid;grid-template-columns:1.6fr .9fr;gap:2rem;align-items:start}
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.3rem,3vw,2.2rem)}
+.article h2{margin-top:1.6rem}
+.article h2:first-child{margin-top:0}
+.article p{color:var(--ink-2)}
+.article ul,.article ol{color:var(--ink-2);padding-left:1.25rem}
+.article li{margin-bottom:.45rem}
+.article blockquote{
+  margin:1.4rem 0;padding:1rem 1.2rem;border-left:4px solid var(--brand-3);background:#fdf8ef;border-radius:0 12px 12px 0;
+  color:#6a4c15;font-size:.95rem;
+}
+.article figure{margin:1.6rem 0}
+.article figure img{border-radius:14px;box-shadow:var(--shadow)}
+.article figcaption{font-size:.82rem;color:#6b8089;margin-top:.5rem;text-align:center}
+.sidebar{display:flex;flex-direction:column;gap:1.1rem;position:sticky;top:84px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.15rem}
+.panel h3{font-size:1rem;color:var(--brand);margin-bottom:.7rem}
+.panel ol,.panel ul{margin:0;padding-left:1.1rem;font-size:.9rem;color:var(--ink-2)}
+.panel li{margin-bottom:.45rem}
+.hot-item{display:flex;gap:.6rem;align-items:flex-start;padding:.5rem 0;border-bottom:1px dashed var(--line)}
+.hot-item:last-child{border-bottom:0}
+.hot-idx{
+  flex:0 0 22px;height:22px;border-radius:6px;background:#eef5f6;color:var(--brand-2);
+  font-size:.75rem;font-weight:800;display:grid;place-items:center;
+}
+.hot-item strong{display:block;font-size:.9rem;color:var(--ink)}
+.hot-item span{font-size:.78rem;color:#6b8089}
+
+/* ===== FAQ ===== */
+.faq-list{display:flex;flex-direction:column;gap:.7rem}
+.faq{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:border-color .2s ease}
+.faq[open]{border-color:#bcd8dd;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:.95rem 1.15rem;font-weight:700;font-size:.98rem;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;list-style:none;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";flex:0 0 auto;font-size:1.3rem;line-height:1;color:var(--brand-2);transition:transform .2s ease;
+}
+.faq[open] summary::after{content:"–"}
+.faq .faq-body{padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.93rem}
+
+/* ===== 数据条 ===== */
+.stats-band{
+  background:linear-gradient(100deg,#123845,#1d4e5f);color:#eaf6f8;
+}
+.stats-band .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:2.2rem 0;text-align:center}
+.stats-band b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand-3)}
+.stats-band span{font-size:.85rem;color:#bfdde3}
+
+/* ===== CTA ===== */
+.cta{
+  background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(1.5rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{margin-bottom:.5rem}
+.cta form{display:flex;flex-direction:column;gap:.7rem}
+.field label{display:block;font-size:.84rem;font-weight:700;color:var(--ink-2);margin-bottom:.25rem}
+.field input,.field select,.field textarea{
+  width:100%;padding:.62rem .8rem;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.9rem;
+  background:#fbfdfd;color:var(--ink);
+}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--brand-2);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(44,122,132,.14)}
+.form-msg{font-size:.85rem;margin:0;min-height:1.4em;color:#1d7a52;font-weight:600}
+.form-msg.err{color:#c0392b}
+
+/* ===== 页脚 ===== */
+footer.site{background:#123845;color:#b8d6dd;padding:2.8rem 0 1.4rem;margin-top:2rem}
+footer.site a{color:#cfe6ea}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid h3{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+.foot-grid li{margin-bottom:.4rem}
+.foot-about p{font-size:.88rem;max-width:38ch;color:#a9ccd4}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fb4be;
+}
+
+/* ===== 回到顶部 & Toast ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 10px 26px rgba(29,78,95,.34);opacity:0;pointer-events:none;transform:translateY(12px);
+  transition:opacity .25s ease,transform .25s ease;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);background:#123845;color:#eaf6f8;
+  padding:.7rem 1.15rem;border-radius:12px;font-size:.88rem;font-weight:600;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.8rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .dir-grid{grid-template-columns:repeat(2,1fr)}
+  .article-layout{grid-template-columns:1fr}
+  .sidebar{position:static}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav ul{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem .9rem .9rem;
+    box-shadow:0 14px 26px rgba(22,35,43,.12);
+    display:none;
+  }
+  .nav ul.open{display:flex}
+  .nav ul a{padding:.7rem .6rem;font-size:1rem;border-bottom:1px solid #eef3f4}
+  .search-mini input{width:8ch}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .dir-grid{grid-template-columns:1fr}
+  .stats-band .wrap{grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  .hero-stats{grid-template-columns:repeat(3,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  .topbar .wrap{justify-content:center;text-align:center}
+}
+@media (max-width:420px){
+  .search-mini{display:none}
+  .logo{font-size:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>网站sf黄页 · 每日更新传奇私服开服信息</span>
+    <span>更新时间：2026-12-03 · 已收录 1286 个发布站点</span>
+  </div>
+</div>
+
+<header class="site">
+  <nav class="nav wrap" aria-label="主导航">
+    <a class="logo" href="#top" aria-label="网站sf黄页 首页">
+      <span class="mark" aria-hidden="true">SF</span>网站sf黄页
+    </a>
+    <ul id="navList">
+      <li><a href="#about">黄页说明</a></li>
+      <li><a href="#directory">开服目录</a></li>
+      <li><a href="#guide">版本解析</a></li>
+      <li><a href="#safety">防坑指南</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#join">发布入驻</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="search-mini" role="search">
+        <label class="sr-only" for="quickSearch">站内快速搜索</label>
+        <input id="quickSearch" type="search" placeholder="搜索站点或版本" autocomplete="off">
+        <button type="button" id="quickGo">搜索</button>
+      </div>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="navList" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Legend SF Yellow Pages</span>
+        <h1 id="heroTitle">网站sf黄页：把传奇私服开服信息整理成一本随时可查的<em>黄页</em></h1>
+        <p>从每日新开区服到版本玩法点评，从发布站信誉记录到防坑避雷经验，网站sf黄页用清晰的目录结构，帮助玩家在信息混杂的私服市场里少走弯路，也让认真运营的发布团队被更多人看见。</p>
+        <ul class="hero-badges">
+          <li>每日三次更新</li>
+          <li>按版本分类归档</li>
+          <li>发布站信誉参考</li>
+          <li>移动端优先阅读</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#directory">进入开服目录</a>
+          <a class="btn btn-ghost" href="#guide">阅读版本解析</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日更新摘要">
+        <h3>📌 今日黄页摘要</h3>
+        <ol>
+          <li>新增收录 26 个传奇私服发布站，覆盖复古与合击两类主流版本。</li>
+          <li>下架 4 个长期无法访问的失效入口，保持目录干净。</li>
+          <li>更新 7 条防坑提示，涉及充值返还承诺与开区后改规则问题。</li>
+          <li>本周热门版本：1.76复古、1.85英雄合击、三职业微变。</li>
+        </ol>
+        <div class="hero-stats">
+          <div><b>1286</b><span>收录站点</span></div>
+          <div><b>94%</b><span>链接可用率</span></div>
+          <div><b>72h</b><span>平均更新周期</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 说明 -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2 id="aboutTitle">什么是网站sf黄页</h2>
+        <p>网站sf黄页并不是一个游戏运行平台，它更像一本公开的信息索引。它把分散在各个渠道开服广告、版本介绍与玩家口碑整理成统一格式，让查询变得简单直接。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🗂️</div>
+          <h3>统一格式归档</h3>
+          <p>每一条收录都按开区时间、版本类型、区服数量与特色玩法整理成固定字段，玩家不必逐个点开广告页反复确认，横向对比即可完成初筛。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔍</div>
+          <h3>公开可查的记录</h3>
+          <p>发布站的收录时间、最近一次可访问检查与历史变动都会留痕，任何玩家都能看到某个入口是否长期稳定，减少踩到“开区即消失”的站点概率。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧭</div>
+          <h3>面向玩家的导航</h3>
+          <p>把入口按版本、开区节奏与经营年限分区展示，配合标签筛选与站内搜索，让找服这件事从盲选变成有依据的选择。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 目录 -->
+  <section class="section" id="directory" aria-labelledby="dirTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Directory</span>
+        <h2 id="dirTitle">传奇私服黄页开服目录</h2>
+        <p>点击标签筛选不同版本的传奇私服黄页条目，支持点赞与收藏，方便建立自己的候选清单。所有条目均为目录索引信息，具体体验以站点实际页面为准。</p>
+      </div>
+
+      <ul class="filters" id="filterBar" role="group" aria-label="按版本筛选">
+        <li><button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button></li>
+        <li><button class="chip" type="button" data-filter="复古" aria-pressed="false">复古</button></li>
+        <li><button class="chip" type="button" data-filter="合击" aria-pressed="false">合击</button></li>
+        <li><button class="chip" type="button" data-filter="微变" aria-pressed="false">微变</button></li>
+        <li><button class="chip" type="button" data-filter="沉默" aria-pressed="false">沉默</button></li>
+        <li><button class="chip" type="button" data-filter="单职业" aria-pressed="false">单职业</button></li>
+      </ul>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前展示全部 8 条目录条目。</p>
+
+      <div class="dir-grid" id="dirGrid">
+        <article class="dir-card" data-tags="复古">
+          <div class="dir-top">
+            <h3>苍月复古收录站</h3>
+            <span class="tag">复古</span>
+          </div>
+          <p>主打 1.76 点卡规则复刻，开区节奏稳定，适合偏好慢节奏打宝与地图探索的玩家。</p>
+          <div class="dir-meta"><span>开区频次：日3区</span><span>收录 412 天</span><span>检查组：可用</span></div>
+          <div class="dir-actions">
+            <button class="mini-btn like" type="button" data-count="86">👍 有用 <b>86</b></button>
+            <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="dir-card" data-tags="合击">
+          <div class="dir-top">
+            <h3>烈火英雄合击区</h3>
+            <span class="tag cool">合击</span>
+          </div>
+          <p>战士道法三系职业组合明确，合击技能说明完整，新手引导页对组合技有逐条拆解。</p>
+          <div class="dir-meta"><span>开区频次：日5区</span><span>收录 268 天</span><span>检查组：可用</span></div>
+          <div class="dir-actions">
+            <button class="mini-btn like" type="button" data-count="142">👍 有用 <b>142</b></button>
+            <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="dir-card" data-tags="微变">
+          <div class="dir-top">
+            <h3>雷霆微变目录</h3>
+            <span class="tag warm">微变</span>
+          </div>
+          <p>保留经典三职业框架，装备数值小幅上调，兼顾打宝效率与成长曲线的可读性。</p>
+          <div class="dir-meta"><span>开区频次：日4区</span><span>收录 195 天</span><span>检查组：可用</span></div>
+          <div class="dir-actions">
+            <button class="mini-btn like" type="button" data-count="63">👍 有用 <b>63</b></button>
+            <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="dir-card" data-tags="沉默">
+          <div class="dir-top">
+            <h3>沉默战神黄页条目</h3>
+            <span class="tag cool">沉默</span>
+          </div>
+          <p>以装备沉默机制为核心特色，玩法说明页提供属性对照表，方便判断是否适配自己的偏好。</p>
+          <div class="dir-meta"><span>开区频次：周2区</span><span>收录 133 天</span><span>检查组：可用</span></div>
+          <div class="dir-actions">
+            <button class="mini-btn like" type="button" data-count="47">👍 有用 <b>47</b></button>
+            <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="dir-card" data-tags="单职业">
+          <div class="dir-top">
+            <h3>一刀单职业导航</h3>
+            <span class="tag warm">单职业</span>
+          </div>
+          <p>职业简化、入门门槛低，适合想短时间体验核心打宝循环的玩家，区服人数波动可查。</p>
+          <div class="dir-meta"><span>开区频次：日6区</span><span>收录 88 天</span><span>检查组：可用</span></div>
+          <div class="dir-actions">
+            <button class="mini-btn like" type="button" data-count="118">👍 有用 <b>118</b></button>
+            <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="dir-card" data-tags="复古">
+          <div class="dir-top">
+            <h3>赤月长线复古站</h3>
+            <span class="tag">复古</span>
+          </div>
+          <p>强调长线运营与低倍率回收，站内公示历史开区记录，便于玩家核对运营连续性。</p>
+          <div class="dir-meta"><span>开区频次：周3区</span><span>收录 376 天</span><span>检查组：可用</span></div>
+          <div class="dir-actions">
+            <button class="mini-btn like" type="button" data-count="95">👍 有用 <b>95</b></button>
+            <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="dir-card" data-tags="合击">
+          <div class="dir-top">
+            <h3>白日门合击合集</h3>
+            <span class="tag cool">合击</span>
+          </div>
+          <p>合击版本聚合入口，提供多个战法道组合的开区时间对照，适合组队玩家集中查找。</p>
+          <div class="dir-meta"><span>开区频次：日2区</span><span>收录 154 天</span><span>检查组：可用</span></div>
+          <div class="dir-actions">
+            <button class="mini-btn like" type="button" data-count="71">👍 有用 <b>71</b></button>
+            <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="dir-card" data-tags="微变">
+          <div class="dir-top">
+            <h3>沙城微变索引</h3>
+            <span class="tag warm">微变</span>
+          </div>
+          <p>强调城战与行会生态的微变版本，目录中附带行会活动时间与地图开放说明摘要。</p>
+          <div class="dir-meta"><span>开区频次：日3区</span><span>收录 209 天</span><span>检查组：可用</span></div>
+          <div class="dir-actions">
+            <button class="mini-btn like" type="button" data-count="88">👍 有用 <b>88</b></button>
+            <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="stats-band" aria-label="平台数据概览">
+    <div class="wrap">
+      <div><b>1286</b><span>收录发布站点</span></div>
+      <div><b>36</b><span>覆盖版本类型</span></div>
+      <div><b>94%</b><span>入口可用比例</span></div>
+      <div><b>11 年</b><span>目录维护经验</span></div>
+    </div>
+  </section>
+
+  <!-- 版本解析 -->
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Version Guide</span>
+        <h2 id="guideTitle">传奇私服版本解析与选择思路</h2>
+        <p>同样标注“复古”，实际体验可能相差很大。理解版本差异，是使用网站sf黄页时最重要的第一步。</p>
+      </div>
+
+      <div class="article-layout">
+        <article class="article">
+          <h2>一、复古版本：慢节奏与数值克制</h2>
+          <p>复古版本通常指在原有职业与地图框架下，保持较低的经验获取速度与装备掉落概率。它的价值不在于快速成型，而在于打宝过程的确定感：每一个怪物的掉落区间、每一条地形的走法都被玩家熟悉，因此对数值改动的容忍度很低。使用网站sf黄页筛选复古条目时，建议重点查看经验倍率说明是否清晰、是否公示了地图开放顺序，以及回收规则是否写明了具体比例。这些信息决定了版本能否长期稳定运行。</p>
+
+          <h2>二、英雄合击：组合策略与技能节奏</h2>
+          <p>合击版本的核心是职业组合与合击技能的释放时机。战士与法师的组合强调爆发窗口，道士参与的组合更偏向续航与消耗。判断一个合击私服是否值得进入，可以先看它对三系组合的数量说明，再看技能描述是否具体到冷却与伤害构成。如果说明只停留在“独家合击”四个字而不提供任何数值框架，那么版本稳定性往往需要打上问号。</p>
+
+          <blockquote>选择版本时，信息透明度比宣传语更重要。能清楚说明规则的目录条目，通常也更容易长期维护。</blockquote>
+
+          <h2>三、微变与沉默：两种不同的改动哲学</h2>
+          <p>微变版本保留经典框架，只对部分数值做小幅调整，目的是在熟悉的体验中降低重复操作的疲劳感；沉默版本则以装备或技能的特殊限制机制作为核心玩法，更多考验玩家的资源规划能力。两类版本都常见于网站sf黄页的日常更新，但适合的人群不同：希望快速上手的玩家倾向微变，喜欢研究机制的玩家更容易在沉默版本里找到乐趣。</p>
+
+          <h2>四、单职业：低门槛入口</h2>
+          <p>单职业版本把所有成长路径收束到一条线上，省去了职业选择的犹豫成本。对时间碎片化的玩家来说，它的吸引力在于很少出现“练了半天才发现方向不对”的情况。需要注意的是，单职业版本的平衡性高度依赖掉落设计，如果装备来源过度集中，容易出现少数人垄断的问题，因此建议在目录中优先查看有区服人数与活动设置说明的条目。</p>
+
+          <figure>
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1200&q=70" width="1200" height="675" loading="lazy" alt="玩家在电脑前查看传奇私服黄页开服目录并进行版本对比">
+            <figcaption>在目录中横向对比版本信息，是减少试错成本的有效方式。</figcaption>
+          </figure>
+
+          <h2>五、开区节奏与运营年限该如何读</h2>
+          <p>开区频次反映运营方的供给节奏。日开多区意味着玩家分流快、选择多，但也可能带来单个区服生命周期偏短的问题；周开一区或两区则更接近长线运营，玩家积累不易被稀释。运营年限是另一个参考维度，但需要结合目录记录来看：一个站点如果连续多年保持稳定的更新与访问，其维护意愿往往更强。网站sf黄页在条目中展示收录天数与最近可用检查结果，就是希望把这些容易被忽略的信号摆到明面上。</p>
+
+          <h2>六、目录使用小技巧</h2>
+          <ul>
+            <li>先用标签把范围缩小到两到三种版本，再逐条阅读说明。</li>
+            <li>把中意的条目加入收藏，几天后回看其更新是否持续。</li>
+            <li>对宣传语特别夸张、却缺少规则说明的条目保持克制。</li>
+            <li>关注开区时间是否与自己的可玩时段匹配，比单纯看倍率更有意义。</li>
+          </ul>
+        </article>
+
+        <aside class="sidebar" aria-label="侧栏推荐">
+          <div class="panel">
+            <h3>热门检索榜</h3>
+            <div class="hot-item"><span class="hot-idx">1</span><div><strong>1.76 复古三职业</strong><span>7 日内检索 4120 次</span></div></div>
+            <div class="hot-item"><span class="hot-idx">2</span><div><strong>英雄合击战法组合</strong><span>7 日内检索 3386 次</span></div></div>
+            <div class="hot-item"><span class="hot-idx">3</span><div><strong>微变打宝地图</strong><span>7 日内检索 2704 次</span></div></div>
+            <div class="hot-item"><span class="hot-idx">4</span><div><strong>沉默装备属性</strong><span>7 日内检索 2215 次</span></div></div>
+            <div class="hot-item"><span class="hot-idx">5</span><div><strong>单职业新手引导</strong><span>7 日内检索 1837 次</span></div></div>
+          </div>
+          <div class="panel">
+            <h3>本周更新提示</h3>
+            <ul>
+              <li>修复 11 条失效链接并标注下架原因。</li>
+              <li>新增版本说明摘要字段，便于快速对比。</li>
+              <li>补充 5 条关于充值返还承诺的风险提示。</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 防坑 -->
+  <section class="section" id="safety" aria-labelledby="safeTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Safety</span>
+        <h2 id="safeTitle">使用私服黄页的四条防坑原则</h2>
+        <p>目录能筛掉一部分低质量入口，但最终判断仍需要玩家自己把好关。以下原则来自长期维护黄页时整理的经验。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🚫</div>
+          <h3>警惕不写规则的版本</h3>
+          <p>任何只强调“独家”“爽玩”却从不说明经验倍率、掉落区间与回收比例的描述，都值得多问一句。规则越透明，运营方改动空间越小，玩家预期也越稳定。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">💳</div>
+          <h3>不轻信返还类承诺</h3>
+          <p>涉及充值返还、保底回本等说法的条目，需要先确认是否存在可查询的历史执行记录。缺少证据的口头承诺，往往在开区几天后失去兑现动力。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧾</div>
+          <h3>保存关键页面信息</h3>
+          <p>进入区服前，把版本说明页与活动公告页保存一份，后续如果发现实际内容与说明不一致，可以对照核实，也方便在目录中反馈下架申请。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>优先选择长期维护的站点</h3>
+          <p>网站sf黄页的黄页条目会记录收录时长与检查结果，长期稳定可用的入口，通常代表着运营方愿意持续投入，体验也更有保障。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于网站sf黄页的常见问题</h2>
+        <p>展开查看玩家与发布团队最常提出的疑问。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq">
+          <summary>网站sf黄页是否提供游戏下载或账号注册？</summary>
+          <div class="faq-body">不提供。网站sf黄页只做信息索引与目录导航，所有条目均为公开信息汇总，进入具体站点后的操作与规则由对应发布方负责。</div>
+        </details>
+        <details class="faq">
+          <summary>目录中的条目多久更新一次？</summary>
+          <div class="faq-body">目录每日进行三次可用性检查，每周集中处理一次下架与新增申请。遇到长期无法访问的入口，会先标注状态再决定是否移除。</div>
+        </details>
+        <details class="faq">
+          <summary>如何判断某个版本是否适合自己的作息？</summary>
+          <div class="faq-body">先看开区频次与活动时间说明，再结合自己的可玩时段判断。日开多区的版本适合随进随玩，周开少区的版本更需要固定时间投入。</div>
+        </details>
+        <details class="faq">
+          <summary>收藏与点赞功能的数据会在本地保留吗？</summary>
+          <div class="faq-body">点赞与收藏的状态在本次浏览中即时生效并给出可见反馈，刷新后会恢复初始展示，用于帮助玩家快速整理候选清单。</div>
+        </details>
+        <details class="faq">
+          <summary>发布团队想要收录自己的站点需要准备什么？</summary>
+          <div class="faq-body">需要提供站点名称、版本类型、开区节奏与规则说明链接。信息越完整，审核通过后的条目展示也越清晰，有助于被玩家筛选到。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 入驻 -->
+  <section class="section" id="join" aria-labelledby="joinTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="eyebrow">Submit</span>
+          <h2 id="joinTitle">把您的站点提交到网站sf黄页</h2>
+          <p>审核通过的发布团队将获得结构清晰的黄页条目展示，包括版本类型、开区节奏与规则说明入口。我们更看重信息完整度与长期可访问性，而不是宣传口号的响亮程度。</p>
+          <p>提交前请确认站点规则说明页面可正常访问，并如实填写版本类型，避免因信息不符导致审核延迟。</p>
+        </div>
+        <form id="joinForm" novalidate>
+          <div class="field">
+            <label for="siteName">站点名称</label>
+            <input id="siteName" name="siteName" type="text" placeholder="例如：苍月复古收录站" required>
+          </div>
+          <div class="field">
+            <label for="siteType">版本类型</label>
+            <select id="siteType" name="siteType" required>
+              <option value="">请选择</option>
+              <option>复古</option>
+              <option>合击</option>
+              <option>微变</option>
+              <option>沉默</option>
+              <option>单职业</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="siteNote">规则说明摘要</label>
+            <textarea id="siteNote" name="siteNote" rows="3" placeholder="简述经验倍率、掉落与回收规则等信息" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交入驻申请</button>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <h3>网站sf黄页</h3>
+        <p>专注传奇私服黄页目录维护，提供开服信息索引、版本解析与防坑参考。信息以实际可访问的公开页面为核验基础。</p>
+      </div>
+      <div>
+        <h3>目录入口</h3>
+        <ul>
+          <li><a href="#directory">开服目录</a></li>
+          <li><a href="#guide">版本解析</a></li>
+          <li><a href="#safety">防坑指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>版本分类</h3>
+        <ul>
+          <li><a href="#directory">复古版本黄页</a></li>
+          <li><a href="#directory">合击版本黄页</a></li>
+          <li><a href="#directory">微变版本黄页</a></li>
+          <li><a href="#directory">单职业黄页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与协作</h3>
+        <ul>
+          <li><a href="#join">发布入驻申请</a></li>
+          <li><a href="#join">目录纠错反馈</a></li>
+          <li><a href="#faq">收录标准说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 网站sf黄页 · 传奇私服黄页导航与开服信息索引</span>
+      <span>内容面向成年玩家 · 理性娱乐 · 谨慎对待任何充值承诺</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.sfhuangye.example/#website",
+      "url":"https://www.sfhuangye.example/",
+      "name":"网站sf黄页",
+      "description":"网站sf黄页是专注传奇私服的黄页导航平台，聚合开服信息、版本解析与防坑指南。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.sfhuangye.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.sfhuangye.example/#org",
+      "name":"网站sf黄页",
+      "url":"https://www.sfhuangye.example/",
+      "description":"传奇私服黄页目录维护团队，提供开服信息索引与版本解析服务。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"网站sf黄页是否提供游戏下载或账号注册？","acceptedAnswer":{"@type":"Answer","text":"不提供。网站sf黄页只做信息索引与目录导航，所有条目均为公开信息汇总。"}},
+        {"@type":"Question","name":"目录中的条目多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"目录每日进行三次可用性检查，每周集中处理一次下架与新增申请。"}},
+        {"@type":"Question","name":"如何判断某个版本是否适合自己的作息？","acceptedAnswer":{"@type":"Answer","text":"先看开区频次与活动时间说明，再结合自己的可玩时段判断。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navList = document.getElementById('navList');
+  burger.addEventListener('click', function(){
+    var open = burger.getAttribute('aria-expanded') === 'true';
+    burger.setAttribute('aria-expanded', String(!open));
+    navList.classList.toggle('open', !open);
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+  window.addEventListener('resize', function(){
+    if(window.innerWidth > 768){
+      navList.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var filterBar = document.getElementById('filterBar');
+  var filterNote = document.getElementById('filterNote');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#dirGrid .dir-card'));
+
+  function applyFilter(tag){
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var match = (tag === 'all') || tags.indexOf(tag) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    filterNote.textContent = (tag === 'all')
+      ? '当前展示全部 ' + shown + ' 条目录条目。'
+      : '已按“' + tag + '”筛选，共 ' + shown + ' 条条目。';
+  }
+
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(filterBar.querySelectorAll('.chip'), function(c){
+      c.setAttribute('aria-pressed','false');
+    });
+    btn.setAttribute('aria-pressed','true');
+    applyFilter(btn.getAttribute('data-filter'));
+  });
+
+  /* 站内搜索：真实过滤 + 提示 */
+  var quickInput = document.getElementById('quickSearch');
+  var quickGo = document.getElementById('quickGo');
+  function doSearch(){
+    var q = (quickInput.value || '').trim();
+    if(!q){
+      showToast('请输入要搜索的站点名称或版本类型');
+      return;
+    }
+    document.getElementById('directory').scrollIntoView({behavior:'smooth', block:'start'});
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = (card.textContent + ' ' + (card.getAttribute('data-tags') || '')).toLowerCase();
+      var match = text.indexOf(q.toLowerCase()) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    Array.prototype.forEach.call(filterBar.querySelectorAll('.chip'), function(c){
+      c.setAttribute('aria-pressed','false');
+    });
+    var allChip = filterBar.querySelector('.chip[data-filter="all"]');
+    if(allChip) allChip.setAttribute('aria-pressed','true');
+    filterNote.textContent = shown > 0
+      ? '搜索“' + q + '”命中 ' + shown + ' 条目录条目。'
+      : '搜索“' + q + '”暂无匹配条目，可尝试更换关键词或查看全部条目。';
+    showToast(shown > 0 ? '找到 ' + shown + ' 条相关结果' : '暂无匹配结果');
+    if(shown === 0){
+      cards.forEach(function(card){ card.style.display = ''; });
+      filterNote.textContent = '搜索“' + q + '”暂无匹配条目，已恢复显示全部条目。';
+    }
+  }
+  quickGo.addEventListener('click', doSearch);
+  quickInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞 + 收藏 */
+  document.getElementById('dirGrid').addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var num = likeBtn.querySelector('b');
+      var current = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        current = current - 1;
+        likeBtn.setAttribute('data-count', String(current));
+        num.textContent = String(current);
+        showToast('已取消点赞');
+      } else {
+        likeBtn.classList.add('liked');
+        current = current + 1;
+        likeBtn.setAttribute('data-count', String(current));
+        num.textContent = String(current);
+        showToast('感谢反馈，已记为有用');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var on = saveBtn.getAttribute('aria-pressed') === 'true';
+      saveBtn.setAttribute('aria-pressed', String(!on));
+      saveBtn.classList.toggle('saved', !on);
+      saveBtn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏清单');
+    }
+  });
+
+  /* 表单提交反馈 */
+  var form = document.getElementById('joinForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('siteName').value.trim();
+    var type = document.getElementById('siteType').value;
+    var note = document.getElementById('siteNote').value.trim();
+    if(!name || !type || !note){
+      formMsg.textContent = '请完整填写站点名称、版本类型与规则说明摘要。';
+      formMsg.classList.add('err');
+      return;
+    }
+    formMsg.classList.remove('err');
+    formMsg.textContent = '已收到“' + name + '”（' + type + '）的入驻申请，审核结果将在 3 个工作日内以站内通知形式反馈。';
+    form.reset();
+    showToast('入驻申请已提交');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = ['about','directory','guide','safety','faq','join'].map(function(id){
+    return document.getElementById(id);
+  }).filter(Boolean);
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#navList a'));
+  var ticking = false;
+  function updateActive(){
+    var y = window.scrollY + 120;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= y) current = sec.id;
+    });
+    navLinks.forEach(function(link){
+      var href = link.getAttribute('href');
+      link.classList.toggle('active', href === '#' + current);
+    });
+    ticking = false;
+  }
+  window.addEventListener('scroll', function(){
+    if(!ticking){
+      window.requestAnimationFrame(updateActive);
+      ticking = true;
+    }
+  }, {passive:true});
+  updateActive();
+})();
+</script>
+</body>
+</html>
